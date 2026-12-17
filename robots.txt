@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fly0pants.github.io/yunairi-towel-oem-spec-hub/sitemap.xml
